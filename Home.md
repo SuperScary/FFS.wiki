@@ -23,3 +23,20 @@ Output:
 ```ffs
 Hello from FFS (For Fuck's Sake)!
 ```
+
+Where to go next
+
+Overview
+ — Why FFS exists, and how it works.
+
+Core Symbols
+ — The 10 basic operations.
+
+Sugar Syntax
+ — Shortcuts and extras.
+
+[Examples](https://github.com/SuperScary/FFS/wiki/Home/Examples)
+ — Working .ffs programs.
+
+[Reference](https://github.com/SuperScary/FFS/wiki/Home/Reference)
+ — Grammar, runtime options, errors.
