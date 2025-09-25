@@ -1,37 +1,35 @@
-Welcome to the FFS Wiki — the official home of the For F*ck’s Sake programming language.
+# FFS — For F*ck’s Sake
 
-FFS is a spiritual successor to Brainfuck:
-- It keeps the tiny instruction set and direct memory manipulation.
-- It fixes the stuff that made Brainfuck a nightmare: undefined EOF, mismatched loops, no debug, no comments.
-- It adds quality-of-life sugar (repeat counts, constants, labels).
+Welcome to the **FFS Wiki** — the official documentation for the *For F*ck’s Sake* programming language.
 
-Hello World in FFS
+FFS is a **spiritual successor to Brainfuck**:
+- Keeps the minimal 1-char instruction set.
+- Fixes Brainfuck’s biggest annoyances: undefined EOF, mismatched loops, no debug, no comments.
+- Adds **quality-of-life sugar** like repeat counts, constants, labels, and comments.
+- And, of course, it doesn’t take itself too seriously.
+
+---
+
+## Example: Hello World
+
 ```ffs
-=72 . =101 . =108 . . =111 . =32 . =102 . =114 . =111 . =109 . =32 . 
-=70 . =70 . =83 . =32 . =40 . =70 . =111 . =114 . =32 . 
-=70 . =117 . =99 . =107 . =39 . =115 . =32 . 
+=72 . =101 . =108 . . =111 . =32 . =102 . =114 . =111 . =109 . =32 .
+=70 . =70 . =83 . =32 . =40 . =70 . =111 . =114 . =32 .
+=70 . =117 . =99 . =107 . =39 . =115 . =32 .
 =83 . =97 . =107 . =101 . =41 . =33 . =10 .
 ```
 
 Output:
 
-```ffs
+```
 Hello from FFS (For Fuck's Sake)!
 ```
 
-Where to go next
+---
 
-Overview
- — Why FFS exists, and how it works.
-
-Core Symbols
- — The 10 basic operations.
-
-Sugar Syntax
- — Shortcuts and extras.
-
-[Examples](https://github.com/SuperScary/FFS/wiki/Home/Examples)
- — Working .ffs programs.
-
-[Reference](https://github.com/SuperScary/FFS/wiki/Home/Reference)
- — Grammar, runtime options, errors.
+## Next Pages
+- [Overview](Overview.md)  
+- [Core Symbols](Core-Symbols.md)  
+- [Sugar Syntax](Sugar-Syntax.md)  
+- [Examples](Examples.md)  
+- [Reference](Reference.md)  
