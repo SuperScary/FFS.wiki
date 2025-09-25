@@ -1,14 +1,9 @@
 Welcome to the FFS Wiki — the official home of the For F*ck’s Sake programming language.
 
 FFS is a spiritual successor to Brainfuck:
-
 - It keeps the tiny instruction set and direct memory manipulation.
-
 - It fixes the stuff that made Brainfuck a nightmare: undefined EOF, mismatched loops, no debug, no comments.
-
 - It adds quality-of-life sugar (repeat counts, constants, labels).
-
-- And it has a sense of humor.
 
 Hello World in FFS
 ```ffs
